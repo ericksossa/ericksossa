@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-hero.svg">
-    <img src="assets/night-hero.gif" alt="Erick Sossa · Full Stack Engineer · IA aplicada" width="100%">
+    <img src="assets/night-hero.gif" alt="Erick Sossa · Full Stack Engineer · IA" width="100%">
   </picture>
 </p>
 
@@ -20,8 +20,8 @@
 
 <p align="center">
   <img src="assets/night-badge-1.svg" alt="6+ AÑOS · PROGRAMANDO" height="30">
-  <img src="assets/night-badge-2.svg" alt="FULL STACK · FRONTEND + BACKEND" height="30">
-  <img src="assets/night-badge-3.svg" alt="IA APLICADA · PRODUCTOS" height="30">
+  <img src="assets/night-badge-2.svg" alt="FULL STACK · FRONTEND + BACKEND + DEVOPS" height="30">
+  <img src="assets/night-badge-3.svg" alt="IA · PRODUCTOS" height="30">
 </p>
 
 <br />
@@ -31,9 +31,9 @@
 ```typescript
 const erick = {
   rol: "Ingeniero de software · Full Stack",
-  stack: ["TypeScript", "React", "Angular", "Node.js", "NestJS"],
-  ahora: ["IA aplicada", "reconstrucción 3D", "investigación cuantitativa"],
-  principio: "Validar con datos antes de dar una mejora por hecha.",
+  stack: ["TypeScript", "React", "Angular", "Node.js", "NestJS", "K8s", "AWS"],
+  ahora: ["IA", "reconstrucción 3D", "investigación cuantitativa"],
+  principio: "git commit -m "feat: construyendo mi mejor versión cada día"",
 };
 ```
 
@@ -44,8 +44,8 @@ const erick = {
 <table>
   <tr><td><b>2019–2020</b></td><td>Desarrollador en I.A.S. Ingeniería, Aplicaciones y Software.</td></tr>
   <tr><td><b>2020–2025</b></td><td>Desarrollo de software en Bancolombia.</td></tr>
-  <tr><td><b>Hoy</b></td><td>Construyo productos de punta a punta, desde la interfaz y la API hasta el despliegue.</td></tr>
-  <tr><td><b>Exploración</b></td><td>En mis proyectos de IA y 3D, comparo resultados con la misma referencia antes de dar una mejora por hecha.</td></tr>
+  <tr><td><b>Hoy</b></td><td>De cero a producción.</td></tr>
+  <tr><td><b>Exploración</b></td><td>En mis proyectos personales</td></tr>
 </table>
 
 </details>
@@ -93,13 +93,6 @@ const erick = {
       <p>App de recordatorios de medicamentos y seguimiento de tratamientos.</p>
       <p><code>Flutter</code> <code>NestJS</code> <code>PostgreSQL</code></p>
       <a href="https://apps.apple.com/co/app/recordamed/id6762159845">Ver en App Store →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 / Perfil de GitHub</h3>
-      <sub><b>Portafolio público</b></sub>
-      <p>El código y los recursos visuales de esta presentación, con dos animaciones locales y alternativas estáticas.</p>
-      <p><code>Markdown</code> <code>SVG</code> <code>Swift</code></p>
-      <a href="https://github.com/ericksossa/ericksossa">Ver repositorio →</a>
     </td>
   </tr>
 </table>
