@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/profile-hero-v3.svg" alt="Erick Sossa · Full Stack Engineer · IA aplicada" width="100%">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-v3.svg">
+    <img src="assets/profile-hero.gif" alt="Erick Sossa · Full Stack Engineer · IA aplicada" width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -10,7 +13,7 @@
   <a href="#stack-técnico"><img src="assets/profile-stack.svg" alt="Ver stack técnico" height="32"></a>
 </p>
 
-<p align="center"><code>6+ años programando</code> &nbsp; <code>Ex-Bancolombia</code> &nbsp; <code>Frontend · Backend · IA</code></p>
+<p align="center"><code>6+ años programando</code> &nbsp; <code>Frontend · Backend · IA</code></p>
 
 ## Sobre mí
 
