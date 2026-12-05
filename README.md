@@ -1,29 +1,70 @@
 <p align="center">
-  <img src="assets/erick-sossa-header.png" alt="Erick Sossa · Software Engineer · Full Stack y productos con IA" width="100%">
+  <img src="assets/profile-hero-v3.svg" alt="Erick Sossa · Full Stack Engineer · IA aplicada" width="100%">
 </p>
 
-# Hola, soy Erick
+<p align="center">
+  <a href="https://www.linkedin.com/in/erick-sossa-996bb419a/"><img src="assets/profile-linkedin.svg" alt="LinkedIn" height="32"></a>
+  &nbsp;
+  <a href="#proyectos"><img src="assets/profile-projects.svg" alt="Ver proyectos" height="32"></a>
+  &nbsp;
+  <a href="#stack-técnico"><img src="assets/profile-stack.svg" alt="Ver stack técnico" height="32"></a>
+</p>
 
-Soy ingeniero de software con más de 6 años de experiencia programando. Trabajo con TypeScript, React, Angular, Node.js y NestJS. Me gusta construir aplicaciones que pueda probar con usuarios y verificar con datos, desde la interfaz hasta el despliegue.
+<p align="center"><code>6+ años programando</code> &nbsp; <code>Ex-Bancolombia</code> &nbsp; <code>Frontend · Backend · IA</code></p>
 
-[LinkedIn](https://www.linkedin.com/in/erick-sossa-996bb419a/)
+## Sobre mí
 
-## Proyectos seleccionados
+```typescript
+const erick = {
+  rol: "Ingeniero de software · Full Stack",
+  stack: ["TypeScript", "React", "Angular", "Node.js", "NestJS"],
+  ahora: ["IA aplicada", "reconstrucción 3D", "investigación cuantitativa"],
+  principio: "Validar con datos antes de dar una mejora por hecha.",
+};
+```
 
-<!-- Los casos sin enlace tienen código privado. Comparte capturas o demos solo después de aprobarlas para uso público. -->
+<details>
+<summary><strong>Mi recorrido, en breve</strong></summary>
 
-### 01 / ME/02 · Probador virtual
-Exploro cómo convertir fotos de prendas reales en modelos 3D para verlas desde otros ángulos y probar combinaciones. Comparo reconstrucciones con la misma prenda y cámara para evaluar forma y textura.
+Trabajé como ingeniero de software en Bancolombia. Hoy construyo productos de punta a punta, desde la interfaz y la API hasta el despliegue. En mis proyectos de IA y 3D, comparo resultados con la misma referencia antes de dar una mejora por hecha.
 
-### 02 / AlphaCore Research Desk · Investigación cuantitativa
-Construyo herramientas para comparar hipótesis con simulaciones y evaluar si la evidencia se sostiene fuera de muestra. El objetivo es distinguir un resultado exploratorio de una ventaja demostrada.
-
-### 03 / RecordaMed · Salud digital
-Desarrollé una aplicación de recordatorios de medicamentos y seguimiento de tratamientos. [Ficha pública en App Store](https://apps.apple.com/co/app/recordamed/id6762159845).
+</details>
 
 ## Experiencia
 
-**Bancolombia · Ingeniero de software · 2020–2025**
+<table width="100%">
+  <tr>
+    <td width="38%"><strong>Ingeniero de software</strong><br>Bancolombia · 2020–2025</td>
+    <td>Experiencia en ingeniería de software en el sector financiero.</td>
+  </tr>
+</table>
+
+## Proyectos
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 / ME/02</h3>
+      <p><strong>Probador virtual · Visión por computador y 3D</strong></p>
+      <p>Convierte fotos de prendas en modelos que se pueden girar y probar sobre un avatar. Comparo reconstrucciones para evaluar la forma y la textura.</p>
+      <p><code>React</code> <code>Three.js</code> <code>Blender</code> <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 / AlphaCore Research Desk</h3>
+      <p><strong>Plataforma de investigación cuantitativa</strong></p>
+      <p>Compara hipótesis con simulaciones y evalúa si la evidencia se sostiene fuera de muestra. Separa los hallazgos exploratorios de los confirmados.</p>
+      <p><code>TypeScript</code> <code>NestJS</code> <code>React</code> <code>Kubernetes</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>03 / RecordaMed</h3>
+      <p><strong>Aplicación de salud digital</strong></p>
+      <p>App de recordatorios de medicamentos y seguimiento de tratamientos. <a href="https://apps.apple.com/co/app/recordamed/id6762159845">Ver en App Store</a>.</p>
+      <p><code>Flutter</code> <code>NestJS</code> <code>PostgreSQL</code></p>
+    </td>
+  </tr>
+</table>
 
 ## Stack técnico
 

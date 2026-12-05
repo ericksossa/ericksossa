@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">Erick Sossa</title><desc id="desc">Full Stack Engineer · IA aplicada</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".18" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101217"/><stop offset=".49" stop-color="#32141e"/><stop offset="1" stop-color="#8f1d29"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".052"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="310" rx="51"/></clipPath>
+    <linearGradient id="line"><stop stop-color="#59d7df"/><stop offset="1" stop-color="#ffb77b"/></linearGradient>
+  </defs>
+  <rect width="1200" height="310" rx="51" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="310" fill="url(#grid)"/>
+    <path d="M37 214v33h37M1126 63h37v33" stroke="#fff" stroke-opacity=".26" stroke-width="2" fill="none"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="308" rx="50" stroke="#b46772" stroke-opacity=".39" fill="none"/>
+  <path d="M565 61h70" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+  <text x="600" y="160" text-anchor="middle" fill="#fff" font-family="DejaVu Sans,Arial,sans-serif" font-size="92" font-weight="700" letter-spacing="-4">Erick Sossa</text>
+  <text x="600" y="218" text-anchor="middle" fill="#ffedf0" font-family="DejaVu Sans,Arial,sans-serif" font-size="34">Full Stack Engineer · IA aplicada</text>
+</svg>
