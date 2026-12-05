@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="355" viewBox="0 0 1200 355" role="img" aria-labelledby="title desc">
+<title id="title">Erick Sossa — Software Engineer</title><desc id="desc">Una ciudad nocturna con líneas cian y ámbar, inspirada en el Oriente antioqueño.</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#070c19"/><stop offset="1" stop-color="#141831"/></linearGradient>
+<linearGradient id="textfade"><stop stop-color="#080d1a"/><stop offset=".53" stop-color="#080d1a" stop-opacity=".94"/><stop offset="1" stop-color="#080d1a" stop-opacity="0"/></linearGradient>
+<linearGradient id="street" x2="0" y2="1"><stop stop-color="#32243b"/><stop offset="1" stop-color="#0a1021"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#b75340" stop-opacity=".5"/><stop offset="1" stop-color="#b75340" stop-opacity="0"/></radialGradient>
+<pattern id="rain" width="33" height="43" patternUnits="userSpaceOnUse"><path d="M8 2 4 15m23 3-6 20" stroke="#9ecbde" stroke-opacity=".16" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="355" fill="url(#sky)"/><ellipse cx="1000" cy="164" rx="310" ry="200" fill="url(#glow)"/>
+<path d="M560 237 661 192 716 198 803 147 864 165 938 109 990 141 1042 128 1101 168 1200 127V275H560Z" fill="#22233b" stroke="#6f4f66" stroke-opacity=".5"/>
+<path d="M607 258V216h42v-37h26v79m12 0V210h40v-48h38v96m22 0V160h43v-29h31v127m20 0V182h62v76m12 0V115h53v-18h18v161m19 0V165h45v93m14 0V126h46v-26h14v158m12 0V149h24v109Z" fill="#0d1427" stroke="#39405a" stroke-width="1.5"/>
+<path d="M796 178h54m-54 12h54m-54 12h54m113-71h53m-53 12h53m-53 12h53m-53 12h53m89-25h46m-46 12h46m-46 12h46" stroke="#73f4e1" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8"/>
+<path d="M667 185v69m357-153v153m117-147v147" stroke="#ffad72" stroke-width="2" opacity=".75"/><path d="M837 133v121m329-149v149" stroke="#66f2df" stroke-width="2" opacity=".65"/>
+<path d="M0 257H1200V355H0Z" fill="url(#street)"/>
+<path d="M944 257 726 355M951 257 1158 355M931 257 618 355M979 257 1200 342" stroke="#67f1df" stroke-opacity=".32" stroke-width="2"/>
+<path d="M1025 263l36 52m79-55 37 90m-340-86-53 56m-87-58-27 38" stroke="#ffab73" stroke-opacity=".35" stroke-width="3" stroke-dasharray="10 5"/>
+<path d="M602 268h585m-613 12h612m-652 17h650m-677 24h681" stroke="#8998c5" stroke-opacity=".14"/>
+<rect width="1200" height="355" fill="url(#rain)"/><rect width="1200" height="355" fill="url(#textfade)"/>
+<path d="M29 68V28h45m1054 0h44v40M29 290v37h45m1054 0h44v-37" fill="none" stroke="#66ecdc" stroke-opacity=".7" stroke-width="2"/>
+<path d="M69 80h36m-36 169h465" stroke="#68efdd" stroke-opacity=".5"/><circle cx="120" cy="80" r="3" fill="#ffaa71"/>
+<text x="140" y="86" fill="#84f7e6" font-size="19" letter-spacing="4" font-family="monospace">COLOMBIA / DEV PORTFOLIO</text>
+<text x="66" y="175" fill="#f2f6ff" font-size="86" font-weight="700" font-family="sans-serif">Erick Sossa</text>
+<text x="71" y="224" fill="#b6c7e6" font-size="30" letter-spacing="2" font-family="monospace">SOFTWARE ENGINEER</text>
+<text x="71" y="287" fill="#75e7da" font-size="19" font-family="monospace">FULL STACK</text><text x="220" y="287" fill="#ffb37c" font-size="19" font-family="monospace">/</text><text x="248" y="287" fill="#75e7da" font-size="19" font-family="monospace">PRODUCTOS CON IA</text>
+</svg>
