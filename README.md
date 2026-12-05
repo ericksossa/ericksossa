@@ -8,7 +8,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-terminal.svg">
-    <img src="assets/night-terminal.gif" alt="Construyendo productos de punta a punta" width="100%">
+    <img src="assets/night-terminal.gif" alt="Building end-to-end products width="100%">
   </picture>
 </p>
 
@@ -121,5 +121,5 @@ const erick = {
   <a href="https://www.linkedin.com/in/erick-sossa-996bb419a/"><img src="assets/night-linkedin.svg" alt="Conectar en LinkedIn" height="32"></a>
 </p>
 <p align="center">
-  <img src="assets/night-footer.svg" alt="Construir. Medir. Mejorar." width="100%">
+  <img src="assets/night-footer.svg" alt="End-to-end software builder." width="100%">
 </p>
